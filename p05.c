@@ -1,5 +1,6 @@
 #include<stdio.h>
 #include<stdlib.h>
+
 int main()
 {
     int n[10]={32,27,64,18,95,14,90,70,60,37};
